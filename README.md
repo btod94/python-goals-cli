@@ -1,18 +1,39 @@
-# Python CLI Goals App
+# Python Goals CLI App
 
-This is a simple interactive Python program to manage your personal goals.
+A simple command-line application written in Python for managing personal goals.
+The app allows you to add, view, edit, delete, search and export goals, with automatic saving to a file and backup creation.
 
-## Features
+This project is part of my learning journey in Python and automation.
+
+---
+
+## 🚀 Features
+
 - Add new goals
-- Display goals with numbered list
-- Delete a goal by its number
-- Interactive menu
+- Show all goals (numbered list)
+- Edit existing goals
+- Delete a single goal
+- Clear all goals
+- Search goals by keyword (case-insensitive)
+- Export goals to a text file
+- Automatic backup file creation
+- Data persistence using text files
 
-## Technologies
+---
+
+## 🛠 Technologies
+
 - Python 3
-- Lists, functions with arguments, while loop, if/else statements
+- File I/O
+- CLI (Command Line Interface)
+- Git & GitHub
+- Linux
 
-## How to run
+---
+
+## ▶️ How to run
+
+1. Clone the repository:
 ```bash
-python goals.py
-
+git clone https://github.com/btod94/python-goals-cli.git
+cd python-goals-cli
